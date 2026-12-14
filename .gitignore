@@ -1,0 +1,21 @@
+# Editor & IDE
+.vscode/
+*.swp
+*.swo
+
+# Arduino / ESP32 build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Environment & log files
+.env
+*.log
+*.tmp
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
