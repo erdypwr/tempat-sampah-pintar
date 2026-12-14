@@ -4,7 +4,7 @@ $host = "localhost";
 $port = "5432";
 $dbname = "db_smart_trash";
 $user = "postgres";
-$password = "Kholis7098"; // Ganti sesuai password PostgreSQL kamu
+$password = "password"; // Ganti sesuai password PostgreSQL kamu
 
 try {
     // Buat objek PDO untuk koneksi PostgreSQL
